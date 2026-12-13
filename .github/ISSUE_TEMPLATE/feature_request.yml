@@ -1,0 +1,15 @@
+name: Feature request
+description: A new skill or an option for an existing one
+labels: [enhancement]
+body:
+  - type: textarea
+    id: task
+    attributes:
+      label: The After Effects task you repeat
+      description: What you do by hand today, and how often.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What the skill or option should do

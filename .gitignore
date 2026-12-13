@@ -1,0 +1,12 @@
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+Thumbs.db
+*.aep
+*.aepx
+renders/
+*.mov
+*.mp4
+*.webm

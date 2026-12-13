@@ -1,0 +1,2 @@
+{"select": "prefix", "prefix": "AL_", "outDir": "D:/renders", "omTemplate": "High Quality with Alpha",
+ "suffix": "_v01", "skipQueued": true, "render": false, "writeBat": true}
