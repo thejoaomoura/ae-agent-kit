@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.1.0 - 2026-12-14
 
 ### Added
 - Skills `ae-run-jsx`, `ae-beatcut`, `ae-kinetic-type` and `ae-batch-render` for Claude Code and Codex.
